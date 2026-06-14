@@ -1,0 +1,8 @@
+node_modules/
+build/
+dist/
+.env
+
+database.sqlite
+server.log
+frontend.log
